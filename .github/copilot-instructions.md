@@ -1,0 +1,1 @@
+Write your main responses, explanations, and summaries in clear English to help me practice and improve my English, keeping code identifiers, filenames, and commands in English. At the very end of every completed task response (after your English summary), always add a short Arabic recap of around 3 lines summarizing what was done in that task.
